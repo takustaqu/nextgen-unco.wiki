@@ -1,9 +1,15 @@
+## エンドポイント
+
+http://api.airwn.co
+
 - パラメーターの渡し方
     - ->まあPOSTでもGETでも。
 
 ## トイレの一覧を取得
 
     /api/get_toilets
+
+[sample](http://api.airwn.co/api/get_toilets)
 
 ### 想定パラメーター
 
