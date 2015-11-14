@@ -22,6 +22,8 @@ http://api.airwn.co
 
     /api/get_toilet_detail
 
+[sample](http://api.airwn.co/api/get_toilet_detail?id=00000)
+
 ### 想定パラメーター
 
 - id(トイレの一意なID)
@@ -30,6 +32,8 @@ http://api.airwn.co
 ## ユーザーの詳細を取得
 
     /api/get_user_detail
+
+[sample](http://api.airwn.co/api/get_user_detail?id=22212)
 
 ### 想定パラメーター
 
